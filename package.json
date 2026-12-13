@@ -1,0 +1,8 @@
+{
+  "name": "edge-long-tail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EDGE: liquidity-aware risk and strategy reality engine for Solana long-tail tokens",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": "22.x" }
+}
